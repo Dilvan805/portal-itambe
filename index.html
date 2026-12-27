@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portal Itambé/BA — Clima, Bolsa Família, Loteria, Futebol e Vagas</title>
+<meta name="description" content="Portal de serviço de Itambé, Bahia: clima ao vivo, calendário do Bolsa Família, resultados da loteria, jogos do Flamengo e Bahia, vagas, concursos e telefones úteis.">
+<meta name="robots" content="index,follow"><meta property="og:title" content="Portal Itambé/BA"><meta property="og:description" content="Clima, Bolsa Família, loteria, futebol e vagas de Itambé/BA num lugar só."><meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Portal Itambé","inLanguage":"pt-BR","about":{"@type":"City","name":"Itambé","address":{"@type":"PostalAddress","addressRegion":"BA","addressCountry":"BR"}}}</script>
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:system-ui,Segoe UI,Roboto,sans-serif;color:#123;background:#eef6f3}
+header{background:linear-gradient(135deg,#064e3b,#0e7c86 60%,#f2a541);color:#fff;padding:26px 16px 18px;text-align:center;position:relative;overflow:hidden}
+header h1{font-size:clamp(34px,8vw,62px);text-shadow:0 3px 16px #0007}header p{opacity:.95}
+nav{position:sticky;top:0;z-index:9;background:#064e3bee;backdrop-filter:blur(10px);display:flex;gap:6px;overflow:auto;padding:10px}
+nav a{color:#fff;text-decoration:none;font-weight:700;background:#ffffff26;padding:9px 14px;border-radius:999px;white-space:nowrap}nav a:hover{background:#f2a541;color:#123}
+.marquee{background:#fef3c7;color:#92400e;overflow:hidden;white-space:nowrap;padding:8px 0;font-weight:700}.marquee div{display:inline-block;animation:s 26s linear infinite}@keyframes s{to{transform:translateX(-50%)}}
+.wrap{max-width:1020px;margin:auto;padding:16px}
+.card{background:#fff;border-radius:24px;padding:22px;margin:18px 0;box-shadow:0 12px 32px #064e3b22;transition:.3s}.card:hover{transform:translateY(-3px)}
+h2{font-size:clamp(24px,5vw,34px);margin-bottom:12px;color:#064e3b}.fonte{font-size:13px;color:#64748b;margin-top:12px}.fonte a{color:#0e7c86}
+.big{font-size:clamp(68px,17vw,120px);font-weight:900;text-align:center;color:#b45309;line-height:1}.center{text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.stat{background:#ecfdf5;border-radius:18px;padding:16px;text-align:center}.stat b{font-size:28px;display:block;color:#064e3b}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:12px}.day{background:#f0fdfa;border-radius:18px;padding:14px;text-align:center}.day .ico{font-size:34px}
+iframe{width:100%;height:340px;border:0;border-radius:18px}
+table{width:100%;border-collapse:collapse}th,td{padding:11px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#ecfdf5}
+.btn{display:inline-block;background:#064e3b;color:#fff!important;text-decoration:none;font-weight:800;padding:12px 18px;border-radius:999px;margin:6px 4px 0 0}.btn.alt{background:#f2a541;color:#123!important}.btn:hover{filter:brightness(1.15)}
+.balls{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.ball{width:44px;height:44px;border-radius:50%;background:#064e3b;color:#fff;display:grid;place-items:center;font-weight:900}
+.banner{background:linear-gradient(135deg,#14532d,#16a34a);color:#fff;text-align:center;border:3px dashed #facc15}.banner h2{color:#facc15;font-size:clamp(28px,7vw,48px)}
+.lojas{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.loja{background:#f0fdf4;border:2px solid #bbf7d0;border-radius:20px;padding:18px;text-align:center}.loja h3{color:#14532d;font-size:22px;margin-bottom:6px}.loja.exemplo{background:#fffbeb;border:2px dashed #facc15}.btn.wa{background:#25d366;color:#052e16!important;font-size:17px;padding:14px 20px}.btn.disabled{background:#e5e7eb;color:#6b7280!important;cursor:default}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.phones div{background:#f8fafc;border-radius:16px;padding:14px}
+footer{background:#064e3b;color:#fff;text-align:center;padding:26px 16px}footer a{color:#facc15}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}.reveal.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<header><h1>🌴 Portal Itambé</h1><p>Clima • Bolsa Família • Loteria • Futebol • Vagas — Itambé/BA num lugar só</p><p id="hoje"></p></header>
+<nav><a href="#clima">🌤️ Clima</a><a href="#bolsa">💳 Bolsa Família</a><a href="#loteria">🍀 Loteria</a><a href="#futebol">⚽ Futebol</a><a href="#vagas">💼 Vagas</a><a href="#prefeitura">🏛️ Prefeitura</a><a href="#whatsapp-lojas">💬 WhatsApp das lojas</a><a href="#telefones">🚨 Telefones úteis</a></nav>
+<div class="marquee"><div>Portal Itambé/BA • Confira sempre a fonte oficial • Clima atualizado ao vivo • Bolsa Família: novo calendário 2027 em 4 dias • Mega da Virada: sorteio 01/01/2027 •&nbsp;</div></div>
+<main class="wrap">
+
+<section class="card reveal" id="clima"><h2>🌤️ Clima agora em Itambé/BA</h2>
+<div class="big" id="temp">--°</div><p class="center" id="cond">Carregando previsão ao vivo…</p><br>
+<div class="grid"><div class="stat">Sensação<b id="sens">--</b></div><div class="stat">Umidade<b id="umid">--</b></div><div class="stat">Vento<b id="vento">--</b></div><div class="stat">Chance de chuva hoje<b id="chuva">--</b></div></div>
+<h3 style="margin:18px 0 10px">Próximos dias</h3><div class="days" id="dias"></div>
+<p class="fonte">Fonte ao vivo: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> • Alertas oficiais: <a href="https://alertas2.inmet.gov.br/" target="_blank" rel="noopener">INMET</a> • Atualizado: <span id="upd">—</span></p>
+<iframe title="Mapa de Itambé/BA" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-40.75%2C-15.32%2C-40.50%2C-15.17&layer=mapnik&marker=-15.245%2C-40.624"></iframe>
+<p class="fonte">Mapa: © OpenStreetMap contributors</p></section>
+
+<section class="card banner reveal"><p>📣 ESPAÇO DO COMÉRCIO LOCAL — exemplo de banner</p><h2>Mercadinho JM e Variedades</h2><p>Rua José Casales, nº 324, Felipe Achy — Itambé/BA<br>Seg a sáb 06:10–11:30 • 14:10–18:00 • Venda no balcão</p>
+<a class="btn alt" href="https://wa.me/5577991553091" target="_blank" rel="noopener">💬 WhatsApp 77 99155-3091</a><a class="btn alt" href="https://dilvan805.github.io/mercadinhojm/" target="_blank" rel="noopener">🛒 Ver produtos</a>
+<p style="margin-top:12px;opacity:.9">Sua loja aqui? Banner mensal para o comércio de Itambé.</p></section>
+
+<section class="card reveal" id="whatsapp-lojas"><h2>💬 WhatsApp das lojas</h2>
+<p style="margin-bottom:14px">Toque no botão da loja e fale direto no WhatsApp dela.</p>
+<div class="lojas">
+<div class="loja"><h3>🛒 Mercadinho JM e Variedades</h3><p>Rua José Casales, nº 324, Felipe Achy<br>Seg a sáb 06:10–11:30 • 14:10–18:00</p><a class="btn wa" href="https://wa.me/5577991553091?text=Ol%C3%A1!%20Vim%20pelo%20Portal%20Itamb%C3%A9." target="_blank" rel="noopener">💬 Chamar no WhatsApp</a><p class="fonte">77 99155-3091</p></div>
+<div class="loja exemplo"><h3>🏪 Sua loja aqui</h3><p>Espaço de exemplo para comércio de Itambé anunciar no Portal.</p><span class="btn disabled">💬 WhatsApp da loja</span><p class="fonte">Exemplo — número entra quando a loja fechar o banner.</p></div>
+<div class="loja exemplo"><h3>👕 Sua loja aqui</h3><p>Outro espaço de exemplo: confecções, farmácia, lanchonete e mais.</p><span class="btn disabled">💬 WhatsApp da loja</span><p class="fonte">Exemplo — botão vira wa.me da loja contratante.</p></div>
+</div></section>
+
+<section class="card reveal" id="bolsa"><h2>💳 Bolsa Família — calendário 2027</h2>
+<p>Novo calendário: pagamento concentrado em <b>4 dias úteis</b> por mês. Janeiro e fevereiro são meses de transição.</p><br>
+<table><tr><th>Mês</th><th>NIS final 1</th><th>Final 2</th><th>Final 3</th><th>Finais 4 a 0</th></tr>
+<tr><td><b>Janeiro/2027</b></td><td>18/01</td><td>19/01</td><td>20/01</td><td>21/01</td></tr>
+<tr><td><b>Fevereiro/2027</b></td><td>15/02</td><td>16/02</td><td>17/02</td><td>18/02</td></tr></table><br>
+<table><tr><th>Março em diante</th><th>Finais 1 e 2</th><th>Finais 3, 4 e 5</th><th>Finais 6, 7 e 8</th><th>Finais 9 e 0</th></tr>
+<tr><td>Março</td><td>16/03</td><td>17/03</td><td>18/03</td><td>19/03</td></tr>
+<tr><td>Abril</td><td>13/04</td><td>14/04</td><td>15/04</td><td>16/04</td></tr>
+<tr><td>Maio</td><td>18/05</td><td>19/05</td><td>20/05</td><td>21/05</td></tr></table>
+<a class="btn" href="https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-familia" target="_blank" rel="noopener">Consultar no gov.br</a>
+<a class="btn alt" href="https://www.caixa.gov.br/programas-sociais/bolsa-familia/Paginas/default.aspx" target="_blank" rel="noopener">Caixa — Bolsa Família</a>
+<p class="fonte">Fonte: Ministério do Desenvolvimento e Assistência Social (MDS), Portaria nº 1.243/2026, divulgada em 23/12/2026. Confira no aplicativo Caixa Tem / Bolsa Família.</p></section>
+
+<section class="card reveal" id="loteria"><h2>🍀 Loteria — resultados</h2><div id="lot"><p>Carregando resultados oficiais da Caixa…</p></div>
+<a class="btn" href="https://loterias.caixa.gov.br/Paginas/default.aspx" target="_blank" rel="noopener">Resultados oficiais — Loterias Caixa</a>
+<p class="fonte">Fonte: Caixa Econômica Federal. Conteúdo informativo, sem venda de apostas. Jogue com responsabilidade (+18).</p></section>
+
+<section class="card reveal" id="futebol"><h2>⚽ Futebol — Flamengo e Bahia</h2>
+<p>Jogos, tabela e notícias nos canais oficiais. Em dia de jogo, confira horário e onde assistir na fonte oficial.</p>
+<a class="btn" href="https://www.flamengo.com.br/" target="_blank" rel="noopener">🔴⚫ Flamengo oficial</a>
+<a class="btn" href="https://www.esporteclubebahia.com.br/" target="_blank" rel="noopener">🔵🔴 Bahia oficial</a>
+<a class="btn alt" href="https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a" target="_blank" rel="noopener">Tabela Brasileirão — CBF</a>
+<p class="fonte">Fontes: clubes e CBF. Nenhum placar é inventado aqui; o link leva à fonte oficial.</p></section>
+
+<section class="card reveal" id="vagas"><h2>💼 Vagas e concursos</h2>
+<p>Vagas em Itambé e região e concursos/PSS da prefeitura. Confira sempre o edital oficial antes de se inscrever — nunca pague para participar de processo seletivo público.</p>
+<a class="btn" href="https://itambe.ba.gov.br/noticias/" target="_blank" rel="noopener">Prefeitura de Itambé — notícias e editais</a>
+<a class="btn" href="https://www.ba.gov.br/trabalho/" target="_blank" rel="noopener">SineBahia / SETRE-BA</a>
+<a class="btn alt" href="https://www.gov.br/pt-br/servicos/consultar-vagas-de-emprego" target="_blank" rel="noopener">Vagas — gov.br</a>
+<p class="fonte">Fontes oficiais: Prefeitura de Itambé, Governo da Bahia e gov.br.</p></section>
+
+<section class="card reveal" id="prefeitura"><h2>🏛️ Prefeitura de Itambé</h2>
+<p>Praça Osório Ferraz, nº 01 — Centro, Itambé/BA • Atendimento seg a sex, 07h às 13h • Telefone (77) 3432-1115</p>
+<a class="btn" href="https://itambe.ba.gov.br/noticias/" target="_blank" rel="noopener">Notícias oficiais da Prefeitura</a>
+<a class="btn alt" href="https://itambe.ba.gov.br/" target="_blank" rel="noopener">Site oficial itambe.ba.gov.br</a>
+<p class="fonte">Fonte: Prefeitura Municipal de Itambé. Este portal não é site oficial da Prefeitura; apenas reúne links públicos com a fonte indicada.</p></section>
+
+<section class="card reveal" id="telefones"><h2>🚨 Telefones úteis e emergência</h2><div class="phones">
+<div><b>🚑 SAMU</b><br>192</div><div><b>🚓 Polícia Militar</b><br>190</div><div><b>🚒 Bombeiros</b><br>193</div>
+<div><b>🛡️ Guarda Municipal / Defesa Civil</b><br>153 • Plantão Defesa Civil (77) 99839-0037</div>
+<div><b>🏛️ Prefeitura</b><br>(77) 3432-1115</div><div><b>🤝 Assistência Social</b><br>(77) 99930-8637</div>
+<div><b>💳 Caixa / Bolsa Família</b><br>111</div><div><b>👴 INSS</b><br>135</div></div>
+<p class="fonte">Números públicos oficiais. Em emergência, ligue direto.</p></section>
+</main>
+<footer><p><b>Portal Itambé/BA</b> — serviço útil para quem mora em Itambé.</p><p><a href="privacidade.html">Privacidade</a> • <a href="termos.html">Termos de uso</a></p><p style="opacity:.85">Dados de fontes oficiais indicadas em cada seção. Confira sempre na fonte.</p></footer>
+<script>
+const $=id=>document.getElementById(id);
+$('hoje').textContent=new Date().toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const icons=c=>c==0?'☀️':c<=2?'🌤️':c==3?'☁️':c<=48?'🌫️':c<=67?'🌧️':c<=82?'🌦️':'⛈️';
+const desc=c=>c==0?'Céu limpo':c<=2?'Sol com nuvens':c==3?'Nublado':c<=48?'Névoa':c<=67?'Chuva':c<=82?'Pancadas de chuva':'Temporal';
+async function clima(){try{
+ const u='https://api.open-meteo.com/v1/forecast?latitude=-15.245&longitude=-40.624&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=America%2FBahia&forecast_days=7';
+ const d=await(await fetch(u)).json(),c=d.current;
+ $('temp').textContent=Math.round(c.temperature_2m)+'°C';$('cond').textContent=desc(c.weather_code)+' em Itambé/BA';
+ $('sens').textContent=Math.round(c.apparent_temperature)+'°C';$('umid').textContent=c.relative_humidity_2m+'%';
+ $('vento').textContent=Math.round(c.wind_speed_10m)+' km/h';$('chuva').textContent=(d.daily.precipitation_probability_max[0]??'—')+'%';
+ $('upd').textContent=new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+ $('dias').innerHTML=d.daily.time.map((t,i)=>{const dt=new Date(t+'T12:00');return `<div class="day"><b>${i==0?'Hoje':dt.toLocaleDateString('pt-BR',{weekday:'short'})}</b><div class="ico">${icons(d.daily.weather_code[i])}</div>${Math.round(d.daily.temperature_2m_max[i])}° / ${Math.round(d.daily.temperature_2m_min[i])}°<br>💧 ${d.daily.precipitation_probability_max[i]??'—'}%</div>`}).join('');
+}catch(e){$('cond').textContent='Não consegui carregar agora. Veja alertas no INMET.'}}
+clima();setInterval(clima,900000);
+async function loteria(){const jogos=[['megasena','Mega-Sena'],['lotofacil','Lotofácil'],['quina','Quina']];let h='';
+ for(const [slug,nome] of jogos){try{const d=await(await fetch('https://servicebus2.caixa.gov.br/portaldeloterias/api/'+slug)).json();
+  const nums=d.listaDezenas||[];h+=`<h3>${nome} — concurso ${d.numero} (${d.dataApuracao||''})</h3><div class="balls">${nums.map(n=>`<span class="ball">${n}</span>`).join('')}</div>`+
+  (d.valorEstimadoProximoConcurso?`<p>Próximo prêmio estimado: <b>${Number(d.valorEstimadoProximoConcurso).toLocaleString('pt-BR',{style:'currency',currency:'BRL'})}</b>${d.dataProximoConcurso?' • '+d.dataProximoConcurso:''}</p>`:'');
+ }catch(e){h+=`<h3>${nome}</h3><p>Resultado no site oficial da Caixa (link abaixo).</p>`}}
+ $('lot').innerHTML=h}
+loteria();
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:0,rootMargin:'-5% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
