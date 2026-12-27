@@ -59,6 +59,7 @@ footer{background:#064e3b;color:#fff;text-align:center;padding:26px 16px}footer 
 <div class="big" id="temp">--°</div><p class="center" id="cond">Carregando previsão ao vivo…</p><br>
 <div class="grid"><div class="stat">Sensação<b id="sens">--</b></div><div class="stat">Umidade<b id="umid">--</b></div><div class="stat">Vento<b id="vento">--</b></div><div class="stat">Chance de chuva hoje<b id="chuva">--</b></div></div>
 <h3 style="margin:18px 0 10px">Próximos dias</h3><div class="days" id="dias"></div>
+<p class="fonte">💧 % = maior chance de chuva em alguma hora do dia (pode ser só uma pancada rápida); mm = quantidade de chuva prevista no dia todo. Modelos diferentes podem mostrar chances diferentes.</p>
 <p class="fonte">Fonte ao vivo: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> • Alertas oficiais: <a href="https://alertas2.inmet.gov.br/" target="_blank" rel="noopener">INMET</a> • Atualizado: <span id="upd">—</span></p>
 <iframe title="Mapa de Itambé/BA" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-40.75%2C-15.32%2C-40.50%2C-15.17&layer=mapnik&marker=-15.245%2C-40.624"></iframe>
 <p class="fonte">Mapa: © OpenStreetMap contributors</p></section>
@@ -126,13 +127,13 @@ $('hoje').textContent=new Date().toLocaleDateString('pt-BR',{weekday:'long',day:
 const icons=c=>c==0?'☀️':c<=2?'🌤️':c==3?'☁️':c<=48?'🌫️':c<=67?'🌧️':c<=82?'🌦️':'⛈️';
 const desc=c=>c==0?'Céu limpo':c<=2?'Sol com nuvens':c==3?'Nublado':c<=48?'Névoa':c<=67?'Chuva':c<=82?'Pancadas de chuva':'Temporal';
 async function clima(){try{
- const u='https://api.open-meteo.com/v1/forecast?latitude=-15.245&longitude=-40.624&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=America%2FBahia&forecast_days=7';
+ const u='https://api.open-meteo.com/v1/forecast?latitude=-15.245&longitude=-40.624&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum&timezone=America%2FBahia&forecast_days=7';
  const d=await(await fetch(u)).json(),c=d.current;
  $('temp').textContent=Math.round(c.temperature_2m)+'°C';$('cond').textContent=desc(c.weather_code)+' em Itambé/BA';
  $('sens').textContent=Math.round(c.apparent_temperature)+'°C';$('umid').textContent=c.relative_humidity_2m+'%';
  $('vento').textContent=Math.round(c.wind_speed_10m)+' km/h';$('chuva').textContent=(d.daily.precipitation_probability_max[0]??'—')+'%';
  $('upd').textContent=new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
- $('dias').innerHTML=d.daily.time.map((t,i)=>{const dt=new Date(t+'T12:00');return `<div class="day"><b>${i==0?'Hoje':dt.toLocaleDateString('pt-BR',{weekday:'short'})}</b><div class="ico">${icons(d.daily.weather_code[i])}</div>${Math.round(d.daily.temperature_2m_max[i])}° / ${Math.round(d.daily.temperature_2m_min[i])}°<br>💧 ${d.daily.precipitation_probability_max[i]??'—'}%</div>`}).join('');
+ $('dias').innerHTML=d.daily.time.map((t,i)=>{const dt=new Date(t+'T12:00');return `<div class="day"><b>${i==0?'Hoje':dt.toLocaleDateString('pt-BR',{weekday:'short'})}</b><div class="ico">${icons(d.daily.weather_code[i])}</div>${Math.round(d.daily.temperature_2m_max[i])}° / ${Math.round(d.daily.temperature_2m_min[i])}°<br>💧 ${d.daily.precipitation_probability_max[i]??'—'}% • ${Number(d.daily.precipitation_sum?.[i]??0).toLocaleString('pt-BR',{maximumFractionDigits:1})} mm</div>`}).join('');
 }catch(e){$('cond').textContent='Não consegui carregar agora. Veja alertas no INMET.'}}
 clima();setInterval(clima,900000);
 async function loteria(){const jogos=[['megasena','Mega-Sena'],['lotofacil','Lotofácil'],['quina','Quina']];let h='';
