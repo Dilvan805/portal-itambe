@@ -25,11 +25,34 @@ table{width:100%;border-collapse:collapse}th,td{padding:11px;border-bottom:1px s
 .phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.phones div{background:#f8fafc;border-radius:16px;padding:14px}
 footer{background:#064e3b;color:#fff;text-align:center;padding:26px 16px}footer a{color:#facc15}
 .reveal{opacity:0;transform:translateY(24px);transition:.7s}.reveal.on{opacity:1;transform:none}
+.side{position:fixed;top:248px;width:168px;z-index:8;display:none;flex-direction:column;gap:14px}
+.side.left{left:max(12px,calc(50% - 712px))}.side.right{right:max(12px,calc(50% - 712px))}
+.side a{text-decoration:none}
+.side .ad{border-radius:22px;padding:20px 14px;text-align:center;box-shadow:0 12px 32px #064e3b33;transition:.25s}
+.side .ad:hover{transform:translateY(-3px)}
+.side .ad.merc{background:linear-gradient(160deg,#14532d,#16a34a);color:#fff;border:3px dashed #facc15}
+.side .ad.merc h3{color:#facc15;font-size:24px;line-height:1.15;margin:8px 0}
+.side .ad.loja{background:#fffbeb;color:#92400e;border:3px dashed #f2a541}
+.side .ad.loja h3{font-size:25px;line-height:1.15;margin:8px 0;color:#b45309}
+.side .ad small{display:block;opacity:.9;line-height:1.35}
+.side .ad .cta{display:block;margin-top:14px;background:#25d366;color:#052e16;font-weight:900;padding:11px 8px;border-radius:999px}
+.side .ad.loja .cta{background:#f2a541;color:#123}
+.side .tag{font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+@media(min-width:1280px){.side{display:flex}}
+@media print{.side{display:none!important}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style></head><body>
 <header><h1>🌴 Portal Itambé</h1><p>Clima • Bolsa Família • Loteria • Futebol • Vagas — Itambé/BA num lugar só</p><p id="hoje"></p></header>
 <nav><a href="#clima">🌤️ Clima</a><a href="#bolsa">💳 Bolsa Família</a><a href="#loteria">🍀 Loteria</a><a href="#futebol">⚽ Futebol</a><a href="#vagas">💼 Vagas</a><a href="#prefeitura">🏛️ Prefeitura</a><a href="#whatsapp-lojas">💬 WhatsApp das lojas</a><a href="#telefones">🚨 Telefones úteis</a></nav>
 <div class="marquee"><div>Portal Itambé/BA • Confira sempre a fonte oficial • Clima atualizado ao vivo • Bolsa Família: novo calendário 2027 em 4 dias • Mega da Virada: sorteio 01/01/2027 •&nbsp;</div></div>
+<aside class="side left" aria-label="Anúncios lado esquerdo">
+<a class="ad merc" href="https://wa.me/5577991553091?text=Ol%C3%A1!%20Vim%20pelo%20Portal%20Itamb%C3%A9." target="_blank" rel="noopener"><span class="tag">📣 Comércio local</span><h3>Mercadinho JM e Variedades</h3><small>Rua José Casales, nº 324, Felipe Achy<br>Seg a sáb 06:10–11:30 • 14:10–18:00</small><span class="cta">💬 WhatsApp</span><small style="margin-top:8px">77 99155-3091</small></a>
+<a class="ad loja" href="https://wa.me/5577991553091?text=Ol%C3%A1!%20Quero%20anunciar%20minha%20loja%20no%20Portal%20Itamb%C3%A9." target="_blank" rel="noopener"><span class="tag">Espaço livre</span><h3>Sua loja aqui</h3><small>Banner lateral para o comércio de Itambé</small><span class="cta">Quero anunciar</span></a>
+</aside>
+<aside class="side right" aria-label="Anúncios lado direito">
+<a class="ad loja" href="https://wa.me/5577991553091?text=Ol%C3%A1!%20Quero%20anunciar%20minha%20loja%20no%20Portal%20Itamb%C3%A9." target="_blank" rel="noopener"><span class="tag">Espaço livre</span><h3>Sua loja aqui</h3><small>Confecções, farmácia, lanchonete e mais</small><span class="cta">Quero anunciar</span></a>
+<a class="ad merc" href="https://wa.me/5577991553091?text=Ol%C3%A1!%20Vim%20pelo%20Portal%20Itamb%C3%A9." target="_blank" rel="noopener"><span class="tag">📣 Exemplo</span><h3>Mercadinho JM</h3><small>Variedades e produtos do mercadinho no balcão</small><span class="cta">💬 Chamar no WhatsApp</span></a>
+</aside>
 <main class="wrap">
 
 <section class="card reveal" id="clima"><h2>🌤️ Clima agora em Itambé/BA</h2>
