@@ -1,0 +1,10 @@
+# Segredos nunca sobem para o GitHub (receita 27/12/2026)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+credentials*.json
+node_modules/
+*.log
